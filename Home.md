@@ -16,9 +16,8 @@ ChemDistiller is a high-throughput annotation engine for tandem mass spectra. Th
 5. `rdkit` is also suggested but not compulsory for this software:  
    `conda install -c rdkit rdkit`
 
-### Acknowledge:  
-
-I apologize for all inconvenience that I have brought with. **Databases can be downloaded from <https://www.mediafire.com/folder/v5l4380gqbvie/DBs> to "<your_local_chemdisdiller_folder_name>/DBs", and SVMs can be downloaded from <https://www.mediafire.com/folder/v4lb8s2nns9c6/SVMs> to "<your_local_chemdisdiller_folder_name>/SVMs".** Note that these data sources may have individual restrictions regarding commercial use and do not forget to properly cite the original databases as well as ChemDistiller(https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/bty080/4852828) in your publications.
+### Installation Requirements:  
+For proper use, different molecular databases such as ChemSpider, HMDB and MassBank have to be downloaded from <https://www.mediafire.com/folder/v5l4380gqbvie/DBs> to "<your_local_chemdisdiller_folder_name>/DBs". Additinally, different trained SVMs must be downloaded from <https://www.mediafire.com/folder/v4lb8s2nns9c6/SVMs> to "<your_local_chemdisdiller_folder_name>/SVMs". Note that these data sources may have individual restrictions regarding commercial use. These additional files are provided by orginal authors.  
 
 ### Change Log:
 1. modified "html_report.py" and changed the numbering to be displayed on the output ".html" files to start with "1".  
