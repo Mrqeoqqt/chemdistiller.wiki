@@ -32,7 +32,7 @@ input: a directory or file path
 mode:  0/1  
        0 indicates using INCHIKEY as db_molecule_name, 1 indicates using NAME as db_molecule_name.  
 output_folder: optional, an output directory path  
-sample_file: optional, default <chemdistiller_path>/Input_Sample/0_empty.txt  
+sample_file: optional, default <your_local_chemdisdiller_folder_name>/Input_Sample/0_empty.txt  
 6. added RankTestJson.py module. This module is a util to find the exact molecule rank among chemdistiller output candidates for known molecules with inchi or inchikey.  
 **Dependency**: chemdistiller.utils.inchi.inchikey_from_inchi  
 **Usage**:  
